@@ -1,2 +1,3 @@
 # ForestHW
 Here are some of the problems I am facing in my project [This is my project homework from Codingal] :-
+1. My CheckPoint Code provided from the homework page does not work [A mistake of mine]                                                                                        2.Some of the parts I added Are glitchy                                                                                                                                         3.The flag that you Codingal Adviced me to add to highlight you checkpoint, The flag does not hold on to the stick attached to it and always falls
